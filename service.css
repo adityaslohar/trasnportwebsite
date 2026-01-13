@@ -1,0 +1,875 @@
+/* Reset box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Global */
+body {
+  margin: 0;
+  font-family: "Rasa", serif;
+  background-color: #f6f7fb;
+  color: #333333;
+}
+
+/* ================= HERO ================= */
+
+.hero-section {
+  position: relative;
+  height: 430px;
+  background-image: url("/images/Group\ 1261157279.svg");
+  background-size: cover;
+  background-position: center center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* "Our Services" heading – styles as requested */
+.hero-title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-family: "Rasa", serif;
+  font-weight: 500;
+  font-style: normal;   /* Medium style simulated */
+  font-size: 80px;
+  line-height: 82px;
+  letter-spacing: 0;
+  text-align: center;
+      margin-top: 15%;
+  /* leading-trim: none; */
+}
+
+
+/* ================= SERVICES SECTION ================= */
+.service-card-body{
+    margin: 5% 0%;
+}
+.services-section {
+  background-color: #f6f7fb;
+  padding-top: 110px;  /* space under angled bar */
+  padding-bottom: 90px;
+}
+
+.services-heading {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #e43b4f;
+  margin-bottom: 12px;
+}
+
+.services-subtitle {
+    max-width: 90%;
+    margin: 0 auto;
+    font-size:1.3rem;
+    color: #7b8494;
+    line-height: 1.6;
+    font-family: "Archivo", sans-serif;
+}
+
+/* Cards */
+.service-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #eceff4;
+  padding: 28px 30px 26px;
+  align-items: flex-start;
+  box-shadow: 0 18px 45px rgba(22, 41, 64, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 55px rgba(22, 41, 64, 0.18);
+}
+
+.service-card-icon {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffe8ee 0%, #ffffff 100%);
+  border: 1px solid #ffd4de;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-card-icon img {
+  max-width: 38px;
+  height: auto;
+}
+
+.service-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1e293b;
+  font-family: "Archivo", sans-serif;
+}
+
+.service-card-text {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #616c7c;
+  font-family: "Archivo", sans-serif;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991.98px) {
+  .hero-section {
+    height: 280px;
+  }
+
+  .hero-title {
+    font-size: 58px;
+    line-height: 60px;
+  }
+
+  .services-section {
+    padding-top: 100px;
+    padding-bottom: 70px;
+  }
+
+  /* font-size adjustments for tablets */
+  .services-heading {
+    font-size: 1.75rem;
+  }
+
+  .services-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .service-card-title {
+    font-size: 1.35rem;
+  }
+
+  .service-card-text {
+    font-size: 1.15rem;
+  }
+
+  .ftl-label-text {
+    font-size: 1.6rem;
+  }
+
+  .ftl-main-title {
+    font-size: 1.35rem;
+  }
+
+  .ftl-body-text {
+    font-size: 1.15rem;
+  }
+
+  .ftl-feature-title {
+    font-size: 1.35rem;
+  }
+
+  .ftl-feature-text {
+    font-size: 1.15rem;
+  }
+
+  .ptl-title-label {
+    font-size: 1.6rem;
+  }
+
+  .ptl-heading {
+    font-size: 1.35rem;
+  }
+
+  .ptl-text {
+    font-size: 1.15rem;
+  }
+
+  .ptl-feature-title {
+    font-size: 1.35rem;
+  }
+
+  .ptl-feature-text {
+    font-size: 1.15rem;
+  }
+
+  .transport-cta-title {
+    font-size: 1.6rem;
+  }
+
+  .transport-cta-text {
+    font-size: 1.15rem;
+  }
+
+  .industries-title {
+    font-size: 1.75rem;
+  }
+
+  .industries-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .industry-card-title {
+    font-size: 1.35rem;
+  }
+
+  .industry-card-text {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    height: 240px;
+  }
+
+  .hero-title {
+    font-size: 44px;
+    line-height: 46px;
+  }
+
+  .service-card {
+    padding: 22px 22px 20px;
+  }
+
+  /* font-size adjustments for small tablets / large phones */
+  .services-heading {
+    font-size: 1.6rem;
+  }
+
+  .services-subtitle {
+    font-size: 1.15rem;
+  }
+
+  .service-card-title {
+    font-size: 1.3rem;
+  }
+
+  .service-card-text {
+    font-size: 1.1rem;
+  }
+
+  .ftl-label-text {
+    font-size: 1.4rem;
+  }
+
+  .ftl-main-title {
+    font-size: 1.3rem;
+  }
+
+  .ftl-body-text {
+    font-size: 1.1rem;
+  }
+
+  .ftl-feature-title {
+    font-size: 1.3rem;
+  }
+
+  .ftl-feature-text {
+    font-size: 1.1rem;
+  }
+
+  .ptl-title-label {
+    font-size: 1.4rem;
+  }
+
+  .ptl-heading {
+    font-size: 1.3rem;
+  }
+
+  .ptl-text {
+    font-size: 1.1rem;
+  }
+
+  .ptl-feature-title {
+    font-size: 1.3rem;
+  }
+
+  .ptl-feature-text {
+    font-size: 1.1rem;
+  }
+
+  .transport-cta-title {
+    font-size: 1.5rem;
+  }
+
+  .transport-cta-text {
+    font-size: 1.1rem;
+  }
+
+  .industries-title {
+    font-size: 1.6rem;
+  }
+
+  .industries-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .industry-card-title {
+    font-size: 1.3rem;
+  }
+
+  .industry-card-text {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-section {
+    height: 220px;
+  }
+
+  .hero-title {
+    font-size: 34px;
+    line-height: 36px;
+  }
+
+  .hero-bottom-wrapper {
+    height: 60px;
+  }
+
+  .hero-bottom-bar {
+    height: 60px;
+  }
+
+  .services-section {
+    padding-top: 90px;
+    padding-bottom: 60px;
+  }
+
+  .ftl-label-text {
+    font-size: 16px;
+  }
+
+  .ftl-feature-card {
+    padding: 18px 18px 16px;
+  }
+
+  .ptl-feature-card {
+    padding: 20px 20px 18px;
+  }
+
+  .industry-card {
+    padding: 22px 20px 20px;
+  }
+
+  /* font-size adjustments for phones */
+  .services-heading {
+    font-size: 1.4rem;
+  }
+
+  .services-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .service-card-title {
+    font-size: 1.2rem;
+  }
+
+  .service-card-text {
+    font-size: 1rem;
+  }
+
+  .ftl-main-title {
+    font-size: 1.15rem;
+  }
+
+  .ftl-body-text {
+    font-size: 1rem;
+  }
+
+  .ftl-feature-title {
+    font-size: 1.2rem;
+  }
+
+  .ftl-feature-text {
+    font-size: 1rem;
+  }
+
+  .ptl-title-label {
+    font-size: 1.1rem;
+  }
+
+  .ptl-heading {
+    font-size: 1.15rem;
+  }
+
+  .ptl-text {
+    font-size: 1rem;
+  }
+
+  .ptl-feature-title {
+    font-size: 1.2rem;
+  }
+
+  .ptl-feature-text {
+    font-size: 1rem;
+  }
+
+  .transport-cta-title {
+    font-size: 1.3rem;
+  }
+
+  .transport-cta-text {
+    font-size: 1rem;
+  }
+
+  .industries-title {
+    font-size: 1.4rem;
+  }
+
+  .industries-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .industry-card-title {
+    font-size: 1.2rem;
+  }
+
+  .industry-card-text {
+    font-size: 1.05rem;
+  }
+}
+
+/* ===================== SECTION 2 – FULL TRUCK LOAD ===================== */
+
+.ftl-section {
+  background-color: #fff4f6; /* light pink background like the design */
+  padding: 70px 0 80px;
+}
+
+/* Top label "FULL TRUCK LOAD" with corner bracket */
+.ftl-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.ftl-label-bracket {
+  width: 28px;
+  height: 28px;
+  border-top: 3px solid #e73b51;
+  border-left: 3px solid #e73b51;
+}
+
+.ftl-label-text {
+  font-family: "Rasa", serif;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e73b51;
+}
+
+/* Main heading and text */
+.ftl-main-title {
+  font-family: "Archivo", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 14px;
+}
+
+.ftl-body-text {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: #555e6b;
+  margin-bottom: 10px;
+  font-family: "Archivo", sans-serif;
+}
+
+/* Right-side image */
+.ftl-image-wrapper {
+  max-width: 520px;
+  height: 450px;
+  margin-left: auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(24, 40, 78, 0.25);
+}
+
+.ftl-image {
+  display: block;
+  width: 100%;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+/* Feature cards grid */
+.ftl-feature-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #f0dde0;
+  padding: 22px 22px 20px;
+  box-shadow: 0 15px 40px rgba(219, 144, 155, 0.18);
+  display: flex;
+  flex-direction: column;
+}
+
+.ftl-feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background-color: #ffe7ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.ftl-feature-icon img {
+ max-width: 100%;
+    height: 100%;
+}
+
+.ftl-feature-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1f2933;
+  font-family: "Archivo", sans-serif;
+}
+
+.ftl-feature-text {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #616a75;
+  font-family: "Archivo", sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .ftl-section {
+    padding: 60px 0 70px;
+  }
+
+  .ftl-image-wrapper {
+    margin: 10px auto 0;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ftl-section {
+    padding: 50px 0 60px;
+  }
+
+  .ftl-main-title {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ftl-label-text {
+    font-size: 16px;
+  }
+
+  .ftl-feature-card {
+    padding: 18px 18px 16px;
+  }
+}
+
+/* ===================== SECTION 3 – PART LOAD ===================== */
+
+.ptl-section {
+  background-color: #ffffff;
+  padding: 70px 0 80px;
+}
+
+/* Image with top-left red bracket */
+.ptl-image-box {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(24, 40, 78, 0.22);
+}
+
+.ptl-image-box::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 32px;
+  height: 32px;
+  border-top: 3px solid #e73b51;
+  border-left: 3px solid #e73b51;
+  z-index: 2;
+}
+
+.ptl-image-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Right-side titles and text */
+.ptl-title-label {
+  font-family: "Rasa", serif;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e73b51;
+  margin-bottom: 8px;
+}
+
+.ptl-heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 14px;
+  font-family: "Archivo", sans-serif;
+}
+
+.ptl-text {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: #555e6b;
+  margin-bottom: 10px;
+  font-family: "Archivo", sans-serif;
+}
+
+/* Feature cards */
+.ptl-feature-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #eeeeee;
+  padding: 24px 26px 22px;
+  box-shadow: 0 16px 40px rgba(15, 35, 52, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ptl-feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 52px rgba(15, 35, 52, 0.14);
+}
+
+.ptl-feature-icon {
+      width: 20%;
+    height: 20%;
+  border-radius: 14px;
+  background-color: #ffe7ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8%;
+}
+
+.ptl-feature-icon img {
+  max-width: 100%;
+  height: auto;
+}
+
+.ptl-feature-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1f2933;
+  font-family: "Archivo", sans-serif;
+}
+
+.ptl-feature-text {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #616a75;
+  font-family: "Archivo", sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .ptl-section {
+    padding: 60px 0 70px;
+  }
+
+  .ptl-image-box {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ptl-section {
+    padding: 50px 0 60px;
+  }
+
+  .ptl-heading {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ptl-feature-card {
+    padding: 20px 20px 18px;
+  }
+}
+
+/* ===================== SECTION 4 – Industries We Serve ===================== */
+
+.industries-section {
+  background-color: #ffffff;
+  padding: 70px 0 90px;
+}
+
+/* CTA banner */
+.transport-cta {
+  position: relative;
+  border-radius: 8px;
+  padding: 4% ;
+  color: #ffffff;
+  background-image:
+    url("/images/sec-4-service.svg");
+  background-size: cover;
+  background-position: center ;
+  /* box-shadow: 0 18px 45px rgba(13, 27, 69, 0.55); */
+  overflow: hidden;
+}
+
+.transport-cta-title {
+  font-family: "Rasa", serif;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.transport-cta-text {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  max-width: 640px;
+  font-family: "Archivo", sans-serif;
+}
+
+/* CTA button */
+.transport-cta-btn {
+  border-radius: 6px;
+    padding: 10px 30px;
+    background-color: #e73b51;
+    font-weight: 600;
+    font-size: 1.2rem;
+    font-family: "Archivo", sans-serif;
+    color: white;
+     text-decoration: none;
+}
+
+.transport-cta-btn:hover,
+.transport-cta-btn:focus {
+  background-color: #ff4c64;
+  border-color: #ff4c64;
+}
+
+/* Section heading under CTA */
+.industries-title {
+  font-family: "Rasa", serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: #e73b51;
+  margin-bottom: 12px;
+}
+
+.industries-subtitle {
+     max-width: 90%;
+    margin: 0 auto;
+    font-size: 1.4rem;
+    color: #7b8494;
+    line-height: 1.6;
+    font-family: "Archivo", sans-serif;
+}
+
+/* Industry cards */
+.industry-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #eeeeee;
+  padding: 26px 26px 24px;
+  box-shadow: 0 16px 40px rgba(15, 35, 52, 0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.industry-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 52px rgba(15, 35, 52, 0.14);
+}
+
+.industry-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background-color: #ffe7ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.industry-icon img {
+  max-width: 100%;
+  height: auto;
+}
+
+.industry-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1f2933;
+  font-family: "Archivo", sans-serif;
+}
+
+.industry-card-text {
+  font-size: 1.4rem;
+  line-height: 1.7;
+  color: #616a75;
+  font-family: "Archivo", sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .industries-section {
+    padding: 60px 0 80px;
+  }
+
+  .transport-cta {
+    padding: 24px 24px;
+  }
+
+  .transport-cta-text {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .industries-section {
+    padding: 50px 0 70px;
+  }
+
+  .transport-cta-title {
+    font-size: 22px;
+  }
+
+  .transport-cta .row > div:first-child {
+    margin-bottom: 10px;
+  }
+
+  .transport-cta-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .ptl-feature-icon{
+    margin-top: 2%;
+  }
+  .transport-cta-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .industry-card {
+    padding: 22px 20px 20px;
+  }
+}

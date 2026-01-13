@@ -1,0 +1,384 @@
+.travelweb-partner-fleet-sec-1{
+    background-image: url(images/travelweb-partner-img1.png);
+     background-size: cover;
+        background-position: center; 
+        /* background-blend-mode: overlay;  */
+         width:auto;
+        height:auto
+        ; 
+}
+
+.travelweb-partner-fleet-sec-1-p1{
+
+font-family: Rasa;
+font-weight: 500;
+font-style: Medium;
+font-size: 4rem;
+padding-top: 10%;
+padding-bottom: 10%;
+text-align: center;
+color: #FFFFFF;
+}
+
+
+/* ----------------------------section2----------------------- */
+.travelweb-partner-sec-2-p1{
+    font-family: Rasa;
+    font-style: SemiBold;
+font-weight: 600;
+font-size: 2.5rem;
+text-align: center;
+color: #E63946;
+
+}
+
+.travelweb-partner-sec-2-p2{
+    font-family: Archivo;
+font-weight: 400;
+font-style: Bold;
+font-size: 1.3rem;
+text-align: center;
+color: #667085;
+margin-left: 21%;
+margin-right: 21%;
+
+
+}
+
+/* ----------------------section3------------------ */
+.travelweb-partner-sec-3{
+    background: #FFF3F5;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding-left: 4%;
+    margin-top: 2%;
+
+}
+.travelweb-partner-sec-3-left-p{
+    font-family: Rasa;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 2.3rem;
+color: #E63946;
+margin-top: 10%;
+
+}
+.travelweb-partner-sec-3-left-p1{
+    font-family: Archivo;
+font-weight: 400;
+font-style: Regular;
+font-size: 1.3rem;
+color: #000000;
+margin-top: 0%;
+margin-bottom: 0%;
+
+}
+.travelweb-partner-img2{
+    width: 80%;
+    margin:10% 5% 5% 10%;
+}
+/* -------------------------------section4-------------------------- */
+.travelweb-partner-sec-4-p{
+    font-family: Rasa;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 2.5rem;
+color: #E63946;
+text-align: center;
+margin-top: 2%;
+margin-bottom: 2%;
+}
+
+.travelweb-partner-sec-4-images{
+    display: flex;
+    justify-content: center;
+margin-left: 5%;
+margin-right: 5%;
+}
+
+.travelweb-partner-img3{
+    width: 100%;
+}
+.travelweb-partner-img11{
+/* width: 50%; */
+margin-top: 81%;
+}
+.travelweb-partner-img4{
+    width: 100%;
+}
+.travelweb-partner-img5{
+    width: 100%;
+}
+.travelweb-partner-img6{
+    width: 100%;
+}
+.travelweb-partner-img7{
+    width: 100%;
+}
+.travelweb-partner-sec-4-text{
+    display: flex;
+    justify-content: space-around;
+}
+.travelweb-partner-sec-4-text-p1{
+    font-family: Archivo;
+font-weight: 700;
+font-style: Bold;
+font-size: 1.2rem;
+color: #E63946;
+margin-top: 2%;
+text-align: center;
+margin-left: 7%;
+}
+
+/* --------------------------section5------------------------------ */
+
+.travelweb-partner-fleet-sec5-line1-col1{
+    border: 1px solid #DBDBDB; 
+    margin-left: 7%;
+    margin-bottom: 2%;
+}
+.travelweb-partner-fleet-sec5-line1-col2{
+    border: 1px solid #DBDBDB; 
+    margin-left: 5%;
+    margin-bottom: 2%;
+}
+.travelweb-partner-fleet-sec5-line1-col3{
+    border: 1px solid #DBDBDB; 
+    margin-left: 5%;
+    margin-bottom: 2%;
+}
+.travelweb-partner-fleet-sec5{
+    margin-top: 2%;
+}
+
+.travelweb-partner-fleet-sec5-line1-up{
+    display: flex;
+    justify-content: flex-start;
+
+    /* align-items: start; */
+     /* border: 1px solid #DBDBDB; */
+      /* margin-top: 5%;  */
+
+}
+.travelweb-partner-img8{
+    width: 20%;
+    height: 20%;
+    margin-left: 5%;
+    margin-top: 5%;
+}
+.travelweb-partner-fleet-sec5-line1-up-p{
+    font-family: Archivo;
+font-weight: 700;
+font-style: Bold;
+font-size: 1rem;
+color: #000000;
+margin-left: 6%;
+    margin-bottom: 0%;
+    margin-top: 10%;
+
+}
+
+.travelweb-partner-fleet-sec5-line1-up-p1{
+    font-family: Archivo;
+font-weight: 400;
+font-style: Regular;
+font-size: 0.9rem;
+color: #455A64;
+margin-top: 5%;
+margin-left: 6%;
+}
+
+.travelweb-partner-fleet-sec5-line1-up-p2{
+    font-family: Archivo;
+font-weight: 400;
+font-style: Regular;
+font-size: 0.9rem;
+color: #455A64;
+margin-top: 2%;
+margin-left: 6%;
+}
+
+.travelweb-partner-fleet-sec5-down{
+    font-family: Archivo;
+font-weight: 400;
+font-style: Regular;
+font-size: 1.2rem;
+text-align: center;
+color: #000000;
+margin-bottom: 5%;
+}
+/* ----------------------section7-------------------------- */
+.travelweb-partner-fleet-sec6{
+    background: #FFF3F5;
+
+}
+.travelweb-partner-fleet-sec6-p1{
+    font-family: Rasa;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 2.3rem;
+color: #E63946;
+text-align: center;
+margin-bottom: 2%;
+padding-top: 2%;
+}
+
+.travelweb-partner-fleet-sec6-p2{
+    font-family: Archivo;
+font-weight: 400;
+font-style: Regular;
+font-size: 1.3rem;
+color: #667085;
+margin-left: 14%;
+margin-right: 14%;
+padding-bottom: 2%;
+text-align: center;
+
+}
+
+/* ===================================media query===================== */
+@media(min-width:320px) and (max-width:425px){
+    .travelweb-partner-sec-4-images{
+    display: block;
+    justify-content: center;
+/* margin-left: 5%; */
+/* margin-right: 5%; */
+}
+.travelweb-partner-sec-4-text{
+    display: block;
+    justify-content: center;
+}
+
+.travelweb-partner-img3{
+    width: 55%;
+margin-left: 18%;
+
+}
+.travelweb-partner-img11{
+/* width: 50%; */
+display: none;
+margin-top: 0%;
+}
+.travelweb-partner-img4{
+    width: 55%;
+    margin-left: 18%;
+    margin-top: 2%;
+}
+.travelweb-partner-img5{
+    width: 55%;
+    margin-left: 18%;
+      margin-top: 2%;
+}
+.travelweb-partner-img6{
+    width: 55%;
+    margin-left: 18%;
+      margin-top: 2%;
+}
+.travelweb-partner-img7{
+    width: 55%;
+    margin-left: 18%;
+      margin-top: 2%;
+}
+.travelweb-partner-sec8-down {
+    margin-left: 2%;
+}
+.travelweb-partner-fleet-sec6{
+    margin-left: 5%;
+
+}
+.travelweb-partner-sec-3{
+    background: #FFF3F5;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+
+.travelweb-partner-sec-3-left-p{
+  
+font-size: 1.5rem;
+margin-top: 5%;
+
+}
+.travelweb-partner-sec-3-left-p1{
+   
+/* font-size: rem; */
+
+}
+.travelweb-partner-sec-2-p2 {
+    
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.travelweb-partner-fleet-sec5-down {
+
+    margin-bottom: 5%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.travelweb-partner-fleet-sec5-line1-col1 {
+    border: 1px solid #DBDBDB;
+    margin-left: 0%;
+    margin-right: 0%;
+}
+.travelweb-partner-fleet-sec5-line1-col2 {
+    border: 1px solid #DBDBDB;
+    margin-left: 0%;
+    margin-right: 0%;
+}
+.travelweb-partner-fleet-sec5-line1-col3 {
+    border: 1px solid #DBDBDB;
+    margin-left: 0%;
+    margin-right: 0%;
+}
+
+.travelweb-partner-sec-4-text-p1 {
+
+    margin-left: 3%;
+}
+}
+
+/* =========================== */
+@media(min-width:426px) and (max-width:768px){
+    .travelweb-partner-sec-3-left-p1 {
+
+    font-size: 1.2rem;
+}
+.travelweb-partner-sec-3-left-p{
+    font-size: 1.5rem;
+}
+.travelweb-partner-img2 {
+    /* width: auto; */
+    height: 70%;
+}
+
+.travelweb-partner-img11 {
+    /* width: 50%; */
+    margin-top: 15%;
+}
+
+.travelweb-partner-fleet-sec5-line1-up-p1{
+font-size: 0.7rem;
+padding-left: 0%;
+margin-left: 0%;
+margin-right: 2%;
+    /* margin-left: 0%; */
+}
+.travelweb-partner-fleet-sec5-line1-up-p2{
+font-size: 0.7rem;
+margin-left: 0%;
+}
+}
+
+/* ======================== */
+@media(min-width:769px) and (max-width:1024px){
+.travelweb-partner-img11 {
+    /* width: 50%; */
+    margin-top: 45%;
+}
+.travelweb-partner-img2 {
+    width: 80%;
+    margin: 10% 5% 5% 10%;
+    height: 81%;
+}
+}

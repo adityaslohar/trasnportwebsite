@@ -1,0 +1,890 @@
+/* ===================================================
+   GENERAL STYLES
+   =================================================== */
+
+body {
+    font-family: 'Archivo', sans-serif;
+    background-color: #f8f8f8;
+    color: #495057;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===================================================
+   SECTION 1: HERO CAROUSEL STYLES
+   =================================================== */
+
+/* Reset Bootstrap carousel indicator defaults */
+.carousel-indicators [data-bs-target] {
+    box-sizing: border-box;
+    text-indent: 0;
+}
+
+.home-sec-1-carousel .carousel-indicators {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+    margin: 0;
+    z-index: 10;
+}
+
+.home-sec-1-carousel .carousel-indicators button {
+    box-sizing: border-box;
+}
+
+/* Main carousel section wrapper */
+.home-sec-1-carousel-section {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+/* Carousel container */
+.home-sec-1-carousel {
+    width: 100%;
+    position: relative;
+}
+
+/* Individual carousel item */
+.home-sec-1-carousel-item {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    max-height: 800px;
+}
+
+/* Carousel images */
+.home-sec-1-carousel-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Content wrapper */
+.home-sec-1-content-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    z-index: 3;
+    padding: 40px 0;
+    pointer-events: none;
+}
+
+.home-sec-1-content-wrapper .container,
+.home-sec-1-content-wrapper .row,
+.home-sec-1-content-wrapper .col-lg-7,
+.home-sec-1-content-wrapper .col-md-9 {
+    pointer-events: none;
+}
+
+.home-sec-1-title,
+.home-sec-1-subtitle,
+.home-sec-1-btn {
+    pointer-events: all;
+}
+
+/* Title */
+.home-sec-1-title {
+    font-family: 'Rasa', serif;
+    color: white;
+    font-weight: 700;
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    animation: fadeInLeft 1s ease-out 0.2s both;
+}
+
+/* Subtitle */
+.home-sec-1-subtitle {
+    font-family: 'Archivo', sans-serif;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    animation: fadeInLeft 1s ease-out 0.4s both;
+}
+
+/* CTA Button */
+.home-sec-1-btn {
+    background-color: #E63946;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 5px;
+    font-family: 'Archivo', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(230, 57, 70, 0.4);
+    animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.home-sec-1-btn:hover {
+    background-color: #d12c3c;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(230, 57, 70, 0.6);
+}
+
+/* Carousel indicators - CIRCULAR, CENTERED, CLICKABLE */
+.home-sec-1-indicators {
+    bottom: 30px;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    margin: 0;
+    gap: 10px;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+    pointer-events: all;
+}
+
+.home-sec-1-indicators button {
+    width: 14px !important;
+    height: 14px !important;
+    border-radius: 50% !important;
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 2px solid white !important;
+    margin: 0 !important;
+    padding: 0;
+    transition: all 0.3s ease;
+    opacity: 1 !important;
+    cursor: pointer;
+    flex: 0 0 14px !important;
+    text-indent: 0 !important;
+    pointer-events: all;
+}
+
+.home-sec-1-indicators button:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    transform: scale(1.2);
+}
+
+.home-sec-1-indicators button.active {
+    width: 14px !important;
+    height: 14px !important;
+    border-radius: 50% !important;
+    background-color: #E63946 !important;
+    border: 2px solid white;
+    transform: scale(1.3);
+    flex: 0 0 14px !important;
+}
+
+/* WhatsApp Chat Button - FLOATING ABOVE ALL SECTIONS */
+.home-sec-1-whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: white;
+    color: #25D366;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-family: 'Archivo', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    z-index: 9999;
+}
+
+.home-sec-1-whatsapp-btn i {
+    font-size: 1.5rem;
+}
+
+.home-sec-1-whatsapp-btn:hover {
+    background-color: #25D366;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* Animations */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===================================================
+   SECTION 2: ABOUT DLPL & CLIENTS
+   =================================================== */
+
+.home-section-container {
+    background-color: white;
+    padding: 30px;
+    background-image: url('/images/home-sec-2-bg-img.png');
+    background-repeat: no-repeat;
+    background-position: top right;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-main-section {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.home-about-heading {
+    font-family: 'Rasa', serif;
+    color: #E63946;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+.home-about-text {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 400;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.home-about-bold-text {
+    font-weight: 600;
+}
+
+.home-know-more-btn {
+    background-color: #E63946;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    font-family: 'Archivo', sans-serif;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.home-know-more-btn:hover {
+    background-color: #d12c3c;
+    color: white;
+}
+
+.home-truck-image-wrapper {
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+.home-truck-img {
+    border-radius: 10px;
+    display: block;
+}
+
+.home-clients-heading {
+    font-family: 'Rasa', serif;
+    color: #E63946;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.home-clients-subtext {
+    font-family: 'Archivo', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: #555;
+    font-style: italic;
+}
+
+.home-clients-logos-row {
+    padding: 20px 0;
+}
+
+.home-client-logo-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.home-client-img {
+    max-width: 100%;
+    height: auto;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.home-client-img:hover {
+    opacity: 1;
+}
+
+/* ===================================================
+   SECTION 3: OUR SERVICES
+   =================================================== */
+
+.home-services-container {
+    background-color: white;
+    padding: 30px;
+    background-image: url('/images/home-sec-3-bg-img.png');
+    background-repeat: no-repeat;
+    background-position: bottom left;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-services-section {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.home-services-heading {
+    font-family: 'Rasa', serif;
+    color: #E63946;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+.home-services-subheading {
+    font-family: 'Archivo', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #555;
+    font-style: italic;
+}
+
+.home-service-card {
+    border-radius: 10px;
+    overflow: hidden;
+    border: none;
+}
+
+.home-service-card-img {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    object-fit: cover;
+    height: 100%;
+}
+
+.home-service-card-title {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.home-service-card-description {
+    font-family: 'Archivo', sans-serif;
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.home-service-features-list {
+    margin-top: 1.5rem;
+    padding-left: 0;
+}
+
+.home-service-feature-item {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+    font-family: 'Archivo', sans-serif;
+    font-size: 1rem;
+    color: #555;
+}
+
+.home-service-feature-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    background-color: #E63946;
+    border-radius: 50%;
+}
+
+.sec-3-img-main-div {
+    padding: 5%;
+    width: 100%;
+    height: 100%;
+}
+
+/* ===================================================
+   SECTION 4: WHY CHOOSE US
+   =================================================== */
+
+.home-why-us-section {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    padding: 2%;
+}
+
+.home-why-us-content-container {
+    background-color: white;
+    border-radius: 10px;
+}
+
+.home-why-us-heading {
+    font-family: 'Rasa', serif;
+    color: #E63946;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.home-why-us-subheading {
+    font-family: 'Archivo', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #555;
+    font-style: normal;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-stats-container {
+    height: fit-content;
+    background-image: url(/images/sec-4-service.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    /* padding-top: 60px;
+    padding-bottom: 60px; */
+    padding: 5%;
+}
+
+.home-stat-item-icon {
+    width: 60px;
+    height: 60px;
+    filter: brightness(0) invert(1);
+    object-fit: contain;
+}
+
+.home-stat-item-number {
+    font-family: 'Rasa', serif;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    color: white;
+}
+
+.home-stat-item-text {
+    font-family: 'Archivo', sans-serif;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.home-feature-card-wrapper {
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-feature-card-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.home-feature-card-icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #ffe0e0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-feature-card-icon-img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.home-feature-card-title {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.home-feature-card-description {
+    font-family: 'Archivo', sans-serif;
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+    font-size: 1.3rem;
+}
+
+/* ===================================================
+   SECTION 5: GALLERY CAROUSEL
+   =================================================== */
+
+.section-6 {
+    padding: 0% 5%;
+}
+
+.section-6-carousel-wrapper {
+    width: 100%;
+    overflow: hidden;
+    padding: 4% 0% 5% 0%;
+    background: #ffffff;
+}
+
+.section-6-carousel-track {
+    display: flex;
+    width: max-content;
+    animation: section-6-scroll 40s linear infinite;
+}
+
+.section-6-carousel-item {
+    flex: 0 0 auto;
+    padding: 0 15px;
+}
+
+.section-6-carousel-item img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.section-6-carousel-item img:hover {
+    transform: scale(1.05);
+}
+
+@keyframes section-6-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ===================================================
+   SECTION 7: PARTNER WITH US
+   =================================================== */
+
+.home-services-container-sec-7 {
+    background-image: url('/images/home-sec-7-bg-img.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2% 0%;
+}
+
+.home-view-detail-btn {
+    background-color: #E63946;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    font-family: 'Archivo', sans-serif;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 2%;
+}
+
+.home-view-detail-btn:hover {
+    background-color: #d12c3c;
+    color: white;
+}
+
+/* ===================================================
+   RESPONSIVE ADJUSTMENTS
+   =================================================== */
+
+/* Large Desktop (min-width: 1200px) */
+@media (min-width: 1200px) {
+    .home-sec-1-title {
+        font-size: 4rem;
+    }
+    
+    .home-sec-1-subtitle {
+        font-size: 1.4rem;
+    }
+
+    .home-about-heading,
+    .home-clients-heading,
+    .home-services-heading,
+    .home-why-us-heading {
+        font-size: 3rem;
+    }
+
+    .home-about-text {
+        font-size: 1.2rem;
+    }
+
+    .home-services-subheading {
+        font-size: 1.3rem;
+    }
+
+    .home-why-us-subheading {
+        font-size: 1.2rem;
+    }
+
+    .home-stat-item-number {
+        font-size: 3rem;
+    }
+
+    .home-stat-item-text {
+        font-size: 1.2rem;
+    }
+
+    .home-feature-card-title {
+        font-size: 1.4rem;
+    }
+
+    .home-feature-card-description {
+        font-size: 1.3rem;
+    }
+}
+
+/* Tablet devices (max-width: 991.98px) */
+@media (max-width: 991.98px) {
+    .home-sec-1-carousel-item {
+        height: 80vh;
+        min-height: 500px;
+    }
+
+    .home-sec-1-title {
+        font-size: 2.8rem;
+    }
+
+    .home-sec-1-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .home-sec-1-btn {
+        padding: 12px 32px;
+        font-size: 1rem;
+    }
+
+    .home-about-heading,
+    .home-services-heading,
+    .home-why-us-heading {
+        font-size: 2.5rem;
+    }
+
+    .home-clients-heading {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile devices (max-width: 767.98px) */
+@media (max-width: 767.98px) {
+    .home-sec-1-carousel-item {
+        height: 70vh;
+        min-height: 500px;
+    }
+
+    .home-sec-1-content-wrapper {
+        padding: 20px 0;
+    }
+
+    .home-sec-1-title {
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+
+    .home-sec-1-subtitle {
+        font-size: 1rem;
+        margin-bottom: 25px;
+    }
+
+    .home-sec-1-btn {
+        padding: 12px 28px;
+        font-size: 0.95rem;
+    }
+
+    .home-sec-1-indicators {
+        bottom: 20px;
+    }
+
+    .home-sec-1-indicators button {
+        width: 12px !important;
+        height: 12px !important;
+        flex: 0 0 12px !important;
+    }
+
+    .home-sec-1-indicators button.active {
+        width: 12px !important;
+        height: 12px !important;
+        transform: scale(1.2);
+        flex: 0 0 12px !important;
+    }
+
+    .home-sec-1-whatsapp-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .home-sec-1-whatsapp-btn i {
+        font-size: 1.3rem;
+    }
+
+    .home-about-col-left,
+    .home-image-col-right {
+        text-align: center;
+    }
+
+    .home-truck-image-wrapper {
+        margin-top: 30px;
+    }
+
+    .home-about-heading,
+    .home-services-heading,
+    .home-why-us-heading {
+        font-size: 2rem;
+    }
+
+    .home-clients-heading {
+        font-size: 1.8rem;
+    }
+
+    .home-services-subheading {
+        font-size: 1rem;
+    }
+
+    .home-why-us-subheading {
+        font-size: 1rem;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .home-stat-item-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .home-stat-item-number {
+        font-size: 2rem;
+    }
+
+    .home-stat-item-text {
+        font-size: 0.9rem;
+    }
+
+    .home-feature-card-icon-box {
+        width: 50px;
+        height: 50px;
+    }
+
+    .home-feature-card-title {
+        font-size: 1.2rem;
+    }
+
+    .home-feature-card-description {
+        font-size: 0.9rem;
+    }
+
+    .section-6-carousel-item img {
+        width: 120px;
+    }
+}
+
+/* Small mobile devices (max-width: 575.98px) */
+@media (max-width: 575.98px) {
+    .home-sec-1-carousel-item {
+        height: 65vh;
+        min-height: 450px;
+    }
+
+    .home-sec-1-title {
+        font-size: 1.6rem;
+    }
+
+    .home-sec-1-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .home-sec-1-btn {
+        padding: 10px 24px;
+        font-size: 0.9rem;
+    }
+
+    .home-sec-1-whatsapp-btn span {
+        display: none;
+    }
+
+    .home-sec-1-whatsapp-btn {
+        padding: 12px;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        justify-content: center;
+    }
+
+    .home-sec-1-whatsapp-btn i {
+        font-size: 1.5rem;
+    }
+
+    .section-6-carousel-item img {
+        width: 100px;
+    }
+}
+
+/* Extra Small Screens (max-width: 480px) */
+@media (max-width: 480px) {
+    .home-sec-1-title {
+        font-size: 1.4rem;
+    }
+
+    .home-sec-1-subtitle {
+        font-size: 0.85rem;
+    }
+
+    .home-about-heading,
+    .home-services-heading,
+    .home-why-us-heading {
+        font-size: 1.6rem;
+    }
+
+    .home-about-text,
+    .home-service-card-description {
+        font-size: 0.95rem;
+    }
+}

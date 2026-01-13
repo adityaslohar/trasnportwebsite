@@ -1,0 +1,337 @@
+/* --- Global Settings --- */
+:root {
+    --primary-red: #ea3f49; /* Matching the red in the design */
+    --light-red-bg: #ffebee;
+    --dark-blue: #232350;   /* Matching the header overlay */
+    --text-color: #495057;
+    --border-color: #dee2e6;
+    --font-heading: 'Rasa', serif;
+    --font-body: 'Archivo', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-color);
+    background-color: #fcfcfc;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+/* --- Hero Section --- */
+.contact-hero-section {
+    position: relative;
+    background-image: url('/images/Group\ 1261157279.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 430px; /* Adjust height as needed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 60px; /* Push text up slightly to avoid the geometric shape */
+}
+
+.hero-title {
+    color: #ffffff;
+    font-size: 4rem; /* Large font size for Rasa */
+    font-weight: 600;
+    margin-top: 20%;
+}
+
+
+
+/* --- Main Content Section --- */
+.contact-content-section {
+    padding: 60px 0 100px 0;
+    background-color: #ffffff;
+}
+
+/* --- Form Card Styles --- */
+.contact-form-card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08); /* Soft shadow */
+    background: #fff;
+}
+
+.form-title {
+    color: var(--primary-red);
+    font-family: var(--font-body); /* Based on image, "Get in touch" looks sans-serif */
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: -0.5px;
+}
+
+.form-subtitle {
+    font-size: 1.3rem;
+    color: #6c757d;
+    line-height: 1.6;
+}
+
+.form-label {
+    font-weight: 500;
+    font-size: 0.85rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    padding: 0.75rem 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #495057;
+    background-color: #fff;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(234, 63, 73, 0.15);
+    border-color: var(--primary-red);
+}
+
+/* Custom Placeholder styling */
+.form-control::placeholder {
+    color: #adb5bd;
+    font-size: 0.9rem;
+}
+
+.custom-send {
+  background-color: var(--primary-red);
+    border-color: var(--primary-red);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    border: none;
+    color: white;
+}
+
+.custom-send:hover {
+    background-color: #d6333c;
+    border-color: #d6333c;
+    box-shadow: 0 4px 10px rgba(234, 63, 73, 0.3);
+}
+
+/* --- Info Card Styles (Right Column) --- */
+.info-card {
+    border: 1px solid #eeeeee; /* Very light border like image */
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    transition: transform 0.2s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    background-color: var(--light-red-bg);
+    border-radius: 8px; /* Slightly rounded corners */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-box i {
+    color: var(--primary-red);
+    font-size: 1.4rem;
+}
+
+.info-title {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #000;
+}
+
+.info-text {
+   font-size: 1rem;
+    color: #555;
+    margin-top: 4.3%;
+    line-height: 1.5;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    .contact-hero-section {
+        height: 300px;
+    }
+    .contact-content-section {
+        padding-top: 40px;
+    }
+   
+}
+
+@media (max-width: 320px){
+ .info-text{
+        font-size: 0.9rem;
+    }
+}
+
+/* ==================== SECTION 2 STYLES ==================== */
+
+/* --- Main Section Layout --- */
+.pan-india-section {
+    padding: 80px 0;
+    background-image: url('/images/main-bg-img.png');
+    background-repeat: no-repeat;
+    background-position: bottom left;
+    background-color: #f8f9fa; 
+    overflow: hidden;
+}
+
+
+
+
+/* Headings */
+.section-heading {
+    color: var(--primary-red);
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.section-subtext {
+    font-size: 1.3rem;
+    color: #666;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+/* --- Map Area --- */
+.map-container {
+   height: 100%;
+   width: 100%;
+    background-color: #e9ecef; /* Placeholder color if image fails */
+}
+
+.map-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: 1px solid var(--primary-red);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+}
+
+/* --- Branches Card (Right Side) --- */
+.branches-card {
+    background: #fff;
+    border-left: 1px solid #f0f0f0;
+}
+
+.branch-icon-wrap {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-red);
+    border-radius: 8px;
+    /* In the design the icon is white on red, or an image. 
+       If using an image inside, add padding/filter if needed */
+}
+
+
+.branch-title {
+    font-family: var(--font-body); /* Based on image, seems sans-serif */
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #212529;
+}
+
+/* City List Styling */
+.city-list li {
+    font-size: 1.3rem;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.city-list li i {
+    color: var(--primary-red);
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+/* Note Box at Bottom of Card */
+.branch-note {
+    background-color: #fbeded; /* Very light red/pink */
+    border-left: 4px solid #f5c2c7;
+}
+.branch-note p ,
+.text-muted{
+    font-size: 1.3rem;
+}
+
+/* --- CTA Banner (Let's Talk Transport) --- */
+.cta-banner {
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cta-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+
+
+.cta-content h2 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+    .branches-card {
+        border-left: none;
+        border-top: 1px solid #f0f0f0;
+    }
+    .map-container {
+       height: 100%;
+       height: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-heading {
+        font-size: 2rem;
+    }
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+    /* Stack the city columns on very small screens? 
+       Usually col-6 is fine on mobile, but if names are long: */
+}
